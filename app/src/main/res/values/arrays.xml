@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="initial_range_values">
+        <item>50</item>
+        <item>1200</item>
+    </array>
+</resources>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@color/surface">
+
+    <EditText
+        android:id="@+id/etVariantSize"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="Size (e.g. XL, 42, 6.5&quot;)"
+        android:background="@drawable/input_background_rounded"
+        android:paddingHorizontal="16dp"
+        android:layout_marginBottom="12dp"
+        android:textColor="@color/text_primary"
+        android:textColorHint="@color/text_secondary"
+        android:inputType="text"/>
+
+    <EditText
+        android:id="@+id/etVariantColor"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="Color (e.g. Midnight Blue)"
+        android:background="@drawable/input_background_rounded"
+        android:paddingHorizontal="16dp"
+        android:layout_marginBottom="12dp"
+        android:textColor="@color/text_primary"
+        android:textColorHint="@color/text_secondary"
+        android:inputType="text"/>
+
+    <EditText
+        android:id="@+id/etVariantPrice"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="Variant Price (₹)"
+        android:background="@drawable/input_background_rounded"
+        android:paddingHorizontal="16dp"
+        android:layout_marginBottom="12dp"
+        android:textColor="@color/text_primary"
+        android:textColorHint="@color/text_secondary"
+        android:inputType="numberDecimal"/>
+
+    <EditText
+        android:id="@+id/etVariantStock"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="Stock for this variant"
+        android:background="@drawable/input_background_rounded"
+        android:paddingHorizontal="16dp"
+        android:layout_marginBottom="12dp"
+        android:textColor="@color/text_primary"
+        android:textColorHint="@color/text_secondary"
+        android:inputType="number"/>
+
+    <EditText
+        android:id="@+id/etVariantSku"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="Variant SKU (Optional)"
+        android:background="@drawable/input_background_rounded"
+        android:paddingHorizontal="16dp"
+        android:textColor="@color/text_primary"
+        android:textColorHint="@color/text_secondary"
+        android:inputType="text"/>
+
+</LinearLayout>

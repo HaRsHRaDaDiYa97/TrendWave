@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "997023864616",
+    "project_id": "trendwave-c54d7",
+    "storage_bucket": "trendwave-c54d7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:997023864616:android:0aa944fe591a7afe35221d",
+        "android_client_info": {
+          "package_name": "com.example.trendwave"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "997023864616-vdmum6j0sv4ihl50buvrek5hiuobia78.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.trendwave",
+            "certificate_hash": "6619220341484518520cc6b1b945468b6942d2de"
+          }
+        },
+        {
+          "client_id": "997023864616-usg66ta94hf9b7b3c4ioko5g74fc1sde.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3j121oewtX6trLajgU_41NAEl4etqH9M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "997023864616-usg66ta94hf9b7b3c4ioko5g74fc1sde.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
